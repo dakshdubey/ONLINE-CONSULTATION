@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConsultEase | Pro Consultations</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">ConsultEase</div>
+        <div id="user-profile-btn" class="hidden">
+            <i class="fa-solid fa-circle-user fa-xl"></i>
+        </div>
+    </header>
+
+    <main id="app-content" class="container">
+        <!-- Views will be injected here -->
+    </main>
+
+    <nav id="bottom-nav" class="bottom-nav hidden">
+        <a href="#" class="nav-item active" data-view="home">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#" class="nav-item" data-view="booking">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Bookings</span>
+        </a>
+        <a href="#" class="nav-item" data-view="profile">
+            <i class="fa-solid fa-user"></i>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>
